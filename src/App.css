@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root {
+    height: 100%;
+}
+
+.light-dark {
+    margin-top: auto;
+    margin-bottom: 20px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}

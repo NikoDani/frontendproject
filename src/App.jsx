@@ -1,17 +1,32 @@
 import './App.css'
+import Header from './components/Header.jsx';
+import Maincont from './components/Maincont.jsx';
+import Sidebar from './components/Sidebar.jsx';
+import CreateInvoice from './components/CreateInvoice.jsx';
+import { useState } from 'react';
 
 function App() {
+  const [isInvoiceOpen, setIsInvoiceOpen] = useState(false);
+
 
   const handleToggleTheme = () => {
     document.body.classList.toggle('dark')
   }
 
   return (
-    <div>
-      <h1 className='text-primary text-2xl'>hello world</h1>
-      <button onClick={handleToggleTheme} className='p-3 rounded-2xl bg-foreground text-background'>Dark/Light</button>
+    <div style={{ display: "flex", height: "100vh" }}>
+      <Sidebar />
+      <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
+        <Header isInvoiceOpen={isInvoiceOpen} setIsInvoiceOpen={setIsInvoiceOpen} />
+        {isInvoiceOpen && (
+          <div style={{ display: "flex", justifyContent: "center", padding: "24px" }}>
+            <CreateInvoice isInvoiceOpen={isInvoiceOpen} setIsInvoiceOpen={setIsInvoiceOpen} />
+          </div>
+        )}
+        <Maincont />
+      </div>
     </div>
-  )
+  );
 }
 
 export default App

@@ -1,0 +1,240 @@
+.invoiceSchema {
+   position: fixed;
+    top: 0;
+    left: 150px;
+    width: 500px;
+    height: 100vh;
+    padding: 24px;
+    background-color: var(--background);
+    border-radius: 0 24px 24px 0;
+    z-index: 1000;
+    opacity: 0;
+    transform: translateX(calc(-100% - 150px));
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1),
+    opacity 0.3s ease;
+     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+ }
+
+ .invoiceSchema.open {
+     transform: translateX(0);
+        opacity: 1;
+ }
+
+.newInvoice {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    }
+
+.billFrom {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--primary);
+    }
+
+.row-1 {
+    display: flex;
+    gap: 16px;
+}
+
+.streetAddress {
+    width: 100%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.city {
+    width: 25%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.postCode {
+    width: 25%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.country {
+    width: 25%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.billTo {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--primary);
+    }
+
+.clientInfo {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+     width: 100%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.clientAddress {
+    display: flex;
+    gap: 16px;
+    margin-top: 60px;
+}
+
+.clientEmail {
+    width: 100%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.row-2 {
+    display: flex;
+    gap: 16px;
+}
+
+.Country {
+    width: 50%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.InvoiceDate {
+    width: 48%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.paymentTerms {
+    width: 48%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.date-terms {
+    display: flex;
+    gap: 16px;
+}
+
+.projectDescription {
+    width: 100%;
+    height: 40px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.itemRow {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.itemRow input {
+    height: 45px;
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    padding: 10px;
+    background-color: var(--input-bg);
+    color: var(--foreground);
+}
+
+.qty {
+    width: 36px;
+    height: 40px;
+    border: 1px solid var(--gray);
+    text-align: center;
+}
+
+.price {
+    flex: 1; 
+}
+
+
+.addItem {
+    width: 100%;
+    height: 50px;
+    background-color:#252945;
+    border-radius: 24px;
+    color: var(--foreground);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-act {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.btn-right-act {
+    display: flex;
+    gap: 16px;
+}
+
+.discard {
+    width: 90px;
+    height: 50px;
+    background-color: var(--background);
+    border-radius: 24px;
+    color: var(--foreground);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.draft {
+    width: 130px;
+    height: 50px;
+    background-color: var(--secondary);
+    color: var(--background);
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.save-send {
+    width: 130px;
+    height: 50px;
+    background-color: var(--primary);
+    color: var(--foreground);
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}

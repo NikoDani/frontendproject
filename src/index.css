@@ -1,4 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght,GRAD@0,17..18,400..700,-44;1,17..18,400..700,-44&family=League+Spartan:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 @import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan", sans-serif;
+}
 
 @custom-variant dark (&:is(.dark *));
 
@@ -20,16 +28,18 @@
   --danger: #EC5757;
   --background: #F8F8FB;
   --foreground: #141625;
+  --input-bg: #ffffff;
 }
 
 .dark{
   --primary: #9277FF;
-  --secondary: #252945;
+  --secondary: #1E2139;
   --gray: #888EB0;  
   --purple: #0C0E16;  
   --danger: #e77e7e;
   --background: #141625;
   --foreground: #F8F8FB;
+  --input-bg: #252945;
 }
 
 @layer base {
@@ -38,5 +48,9 @@
   }
   html {
     @apply font-sans;
+  }
+  input, textarea, select {
+    background-color: var(--input-bg);
+    color: var(--foreground);
   }
 }
